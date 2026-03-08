@@ -1,0 +1,30 @@
+*Algorithme 3*
+*Petit calculatrice de 2 nombre*
+
+Variable:
+	a, b, c : reel
+	
+Debut :
+	AFFICHER "Entrer la valeur de a :"
+	LIRE (a)
+	AFFICHER "Entrer la valeur de b :"
+	LIRE (b)
+	
+	*la variable c prend une nouvelle valeur a chaque affectation peut importe sa valeur precedente*
+	*Addition*
+	c <- a+b
+	AFFICHER "Addition :",c
+	
+	*Soustraction*
+	c <- a-b
+	AFFICHER "Soustraction :",c
+	
+	*Multiplication*
+	c <- a*b
+	AFFICHER "Multiplication :",c
+	
+	*Division*
+	c <- a/b
+	AFFICHER "division :",c
+	
+Fin

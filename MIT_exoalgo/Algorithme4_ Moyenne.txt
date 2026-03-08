@@ -1,0 +1,25 @@
+*Algorithme 2*
+*Moyenne de 5 notes*
+
+Variable :
+	note1, note2, note3, note4, note5, moyenne : reel
+	
+Debut:
+	AFFICHER "Entrer les notes respectives :"
+	AFFICHER "Note1 :"
+	LIRE (note1)
+	AFFICHER "Note2 :"
+	LIRE (note2)
+	AFFICHER "Note3 :"
+	LIRE (note3)
+	AFFICHER "Note2 :"
+	LIRE (note4)
+	AFFICHER "Note2 :"
+	LIRE (note5)
+	
+	moyenne <- (note1 +note2 +note3 +note4 +note5) / 5
+	
+	AFFICHER "Moyenne: ", moyenne," sur 20"
+	
+Fin
+

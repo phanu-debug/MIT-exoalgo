@@ -1,0 +1,23 @@
+*Algorithme 8*
+*Distributeur de billet en ariary*
+
+Variable:
+	somme, billet20, billet10, billet5, billet2, billet1, billet500, billet200, billet100 : entier
+
+Debut :
+	AFFICHER "Entrer une somme d'argent: "
+	LIRE(somme)
+	
+	*tous les valeurs des billets sont en entier, on neglige tous les virgules*
+	billet20 <- entier(somme/20000)
+	billet10 <- entier((somme-(billet20*20000))/10000)
+	billet5 <- entier((somme-((billet20*20000)+(billet10*10000)))/5000)
+	billet2 <- entier((somme-((billet20*20000)+(billet10*10000)+(billet5*5000)))/2000)
+	billet1 <- entier((somme-((billet20*20000)+(billet10*10000)+(billet5*5000)+(billet2*2000)))/1000)
+	billet500 <- entier((somme-((billet20*20000)+(billet10*10000)+(billet5*5000)+(billet2*2000)+(billet1*1000)))/500)
+	billet200 <- entier((somme-((billet20*20000)+(billet10*10000)+(billet5*5000)+(billet2*2000)+(billet1*1000)+(billet500*500)))/200)
+	billet100 <- entier((somme-((billet20*20000)+(billet10*10000)+(billet5*5000)+(billet2*2000)+(billet1*1000)+(billet500*500)+(billet200*200)))/100)
+	
+	AFFICHER billet20, "billet(s) de 20k", billet10, "billet(s) de 10k", billet5, "billet(s) de 5k", billet2, "billet(s) de 2k", billet1, "billet(s) de 1k", billet500, "billet(s) de 500", billet200, "billet(s) de 200", billet100, "billet(s) de 100."
+	
+Fin

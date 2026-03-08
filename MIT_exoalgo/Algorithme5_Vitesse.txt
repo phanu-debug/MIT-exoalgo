@@ -1,0 +1,16 @@
+*Algorithme 5*
+*Calcul de la vitesse moyenne*
+
+Variable:
+	distance, temps, vitesse : reel
+	
+Debut :
+	AFFICHER "La distance parcourue par le vehicule: "
+	LIRE(distance)
+	AFFICHER "La duree du trajet en h: " 
+	LIRE(temps)
+	
+	vitesse = distance/temps
+	AFFICHER "Vitesse : ", vitesse
+	
+Fin

@@ -1,0 +1,19 @@
+*Algorithme 1*
+*Calcul de l'aire d'un rectangle*
+Variable :
+	longueur, largeur, aire : reel
+
+Debut :
+	AFFICHER "Entrer la longueur"
+	LIRE (longueur)
+	
+	AFFICHER "Entrer la largeur"
+	LIRE (largeur)
+	
+	aire <- longueur*largeur
+	
+	AFFICHER "Aire du rectangle : ", aire
+
+Fin
+
+

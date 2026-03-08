@@ -1,0 +1,19 @@
+*Algorithme 4*
+*Conversion de secondes en jours:heures:minutes:secondes*
+
+Variable:
+	seconde_initiale, jour, heure, minute, seconde : entier
+	
+Debut :
+	AFFICHER"Entrer la seconde : "
+	LIRE(seconde_initiale)
+	
+	*tous les valeurs dans les resultats sont en entier, on negglige tous les virgules*
+	jour <- entier(seconde_initiale/(3600*24))
+	heure <- entier(seconde_initiale - (jour*3600*24)/3600)
+	minute <- entier((seconde_initiale - (jour*3600*24 + heure*3600))/60)
+	seconde <- entier(seconde_initiale - (jour*3600*24 + heure*3600 + minute*60))
+	
+	AFFICHER jour, "jour(s)", heure," h ", minute ," min ", seconde, " s"
+	
+Fin

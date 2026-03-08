@@ -1,0 +1,16 @@
+*Algorithme 9*
+*Resolution d'une equation du premier degre de la forme ax +b =0*
+
+Variable:
+	a, b, c : reel
+	
+Debut :
+	AFFICHER "a = "
+	LIRE(a)
+	AFFICHER "b = "
+	LIRE(b)
+	
+	x <- -(b/a)
+	AFFICHER "x = ", x
+	
+Fin

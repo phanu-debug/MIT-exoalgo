@@ -1,0 +1,19 @@
+*Algorithme 10*
+*Phase de la lune"
+*Calcul de la pourcentage de lumiere sur la lune vu de la terre pour voir quelle phase on est, des jours apres la dernieres nouvelle et combien de jours restent avant le prochain nouvelle lune*
+*On fixe la duree entre deux nouvelle lune de 29,5 jours pendant lequel l'illumination est a 0%*
+*nouvelle -> pleine lune = 14,75 jours*
+
+Variable:
+	jour_ecoule, jour_calcul, illumination : entier
+
+Debut :
+	AFFICHER "Les jours ecoules depuis la derniere nouvelle lune : "
+	LIRE(jour_ecoule)
+	
+	jour_calcul <- Valeurabsolu(jour_ecoule - 14,75)
+	illumination <- 100 - ((jour_calcul*100)/14,75)
+	
+	AFFICHER "L'illumination de la lune esr a  :", illumination, "%"
+	
+Fin

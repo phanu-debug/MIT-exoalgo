@@ -1,0 +1,19 @@
+*Algorithme 6*
+*Calcul de prix avec reduction*
+
+Variable:
+	prix, reduction, prix_reduit : reel
+	unite : chaine
+	
+Debut :
+	AFFICHER "Le prix du produit: "
+	LIRE(prix)
+	AFFICHER "Devise:"
+	LIRE (unite)
+	AFFICHER "Le pourcentage de reduction"
+	LIRE(reduction)
+	
+	prix_reduit <- prix - (prix*reduction/100)
+	AFFICHER "Le prix avec reduction est de : ", prix_reduit, unite
+	
+Fin

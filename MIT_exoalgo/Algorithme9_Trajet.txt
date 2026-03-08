@@ -1,0 +1,25 @@
+*Algorithme 9*
+*Cout du trajet voyage en groupe partagees*
+*Le calcul consiste a determiner quel somme chaque passagers doit donner au conducteur pour payer tous le trajet*
+*Le conducteur ne paie rien*
+*Tous les cout sont en ariary*
+
+
+Variable:
+	n_passager, distance, conso, prixlitre, cout_1passager : reel
+
+Debut :
+	AFFICHER "Nombre de passager(sans le chauffer) : "
+	LIRE(n_passager)
+	AFFICHER "Distance du trajet(km) : "
+	LIRE(distance)
+	AFFICHER "Consommation par kilometre(en litre) : "
+	LIRE(conso)
+	AFFICHER "Prix d'un litre de carburant : "
+	LIRE(prixlitre)
+	
+	cout_1passager <- (distance*conso*prixlitre)/n_passager
+	
+	AFFICHER "Chaque passager doit donner :", cout_passager
+	
+Fin
